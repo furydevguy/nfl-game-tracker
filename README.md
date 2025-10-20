@@ -10,6 +10,7 @@ A lightweight web application that connects to the NFL API on RapidAPI to displa
 - ⏱️ Auto-refresh every 30 seconds
 - 🎨 Modern UI with Tailwind CSS
 - 📱 Responsive design
+- randomize fake game data for a demo.
 
 ## Setup Instructions
 
